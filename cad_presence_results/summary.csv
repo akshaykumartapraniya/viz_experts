@@ -1,0 +1,6 @@
+case,photo,absent,not assessable,present
+project121,BG_00.png,0,17,15
+project121,BG_00_TestImage.png,2,17,13
+project121,BG_00_TestImage2.png,2,17,13
+project121,BG_00_TestImage3.png,1,17,14
+testcase2,BG_00.png,2,24,6

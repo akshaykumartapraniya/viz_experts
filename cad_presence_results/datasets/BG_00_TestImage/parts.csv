@@ -1,0 +1,33 @@
+case,photo,stencil,part,prediction,reason,edge_support,changed_fraction,reference_edge_loss,reference_pattern_correlation
+project121,BG_00_TestImage.png,1,side_cover,present,boundary support,1.0,0.0,0.0,1.0
+project121,BG_00_TestImage.png,2,box,present,boundary support,0.677,0.010158180808433117,0.06033643820380926,0.9866596161791097
+project121,BG_00_TestImage.png,3,slanted_plate,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,4,small_washer_2,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,5,small_washer_1,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,6,large_washer_5,present,boundary support,0.73,0.0,0.0,1.0
+project121,BG_00_TestImage.png,7,large_washer_4,present,boundary support,0.625,0.0,0.0,0.9999999999999999
+project121,BG_00_TestImage.png,8,large_washer_3,present,boundary support,0.649,0.0,0.0,1.0
+project121,BG_00_TestImage.png,9,large_washer_2,present,boundary support,0.789,0.0,0.0,1.0
+project121,BG_00_TestImage.png,10,large_washer_1,absent,reference edge structure lost,0.0,0.8536043730782371,1.0,
+project121,BG_00_TestImage.png,11,M10_nuts_5,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,12,M10_nuts_4,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,13,M10_nuts_3,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,14,M10_nuts_2,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,15,M10_nuts_1,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,16,M8_nuts_3,present,boundary support,0.65,0.0,0.0,1.0
+project121,BG_00_TestImage.png,17,M8_nuts_6,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,18,M8_nuts_5,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,19,M8_nuts_4,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,20,M8_nuts_1,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,21,M8_nuts_2,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,22,hex nut style 1 gradeab_iso-7_BRep_1.019,present,boundary support,0.703,0.0,0.0,0.9999999999999998
+project121,BG_00_TestImage.png,23,hex nut style 1 gradeab_iso-7_BRep_1.020,present,boundary support,0.742,0.0,0.0,1.0
+project121,BG_00_TestImage.png,24,hex nut style 1 gradeab_iso-7_BRep_1.021,absent,reference edge structure lost,0.0,0.9423803936905227,1.0,
+project121,BG_00_TestImage.png,25,hex nut style 1 gradeab_iso-7_BRep_1.017,present,boundary support,0.587,0.0,0.0,1.0
+project121,BG_00_TestImage.png,26,hex nut style 1 gradeab_iso-7_BRep_1.018,present,boundary support,0.766,0.0,0.0,1.0
+project121,BG_00_TestImage.png,27,hex nut style 1 gradeab_iso-7_BRep_1.003,present,boundary support,0.993,0.0,0.0,1.0
+project121,BG_00_TestImage.png,28,hex nut style 1 gradeab_iso-7_BRep_1.004,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,29,hex nut style 1 gradeab_iso-7_BRep_1.001,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,30,hex nut style 1 gradeab_iso-7_BRep_1.002,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,31,hex nut style 1 gradeab_iso-7_BRep_1.027,not assessable,no usable CAD footprint,,,,
+project121,BG_00_TestImage.png,32,hex nut style 1 gradeab_iso-7_BRep_1.028,present,boundary support,0.757,0.0,0.0,1.0
